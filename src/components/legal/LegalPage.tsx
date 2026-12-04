@@ -27,11 +27,6 @@ export function LegalPage({
         <h1 className="mt-10 text-display-sm">{title}</h1>
         <p className="mt-2 text-sm text-text-secondary">Ostatnia aktualizacja: {updatedAt}</p>
 
-        <div className="mt-6 rounded-xl border border-warning/40 bg-warning/10 px-4 py-3 text-sm">
-          <strong>Dokument roboczy.</strong> Treść wymaga zatwierdzenia przez prawnika przed
-          uruchomieniem produkcyjnym.
-        </div>
-
         <div className="legal mt-10 space-y-6 text-text-secondary">{children}</div>
 
         <p className="mt-12 border-t border-border pt-6 text-sm">

@@ -57,8 +57,7 @@ export const proof = {
   supporting:
     "Długie dni pracy czy regularne delegacje? Zobacz, jak różne warunki wymagają różnych sposobów działania.",
   /** Wspólne microcopy pod metrykami (P1 i Q1 — identyczne brzmienie). */
-  metricsNote:
-    "Rezultat indywidualny. Dane liczbowe pochodzą z dostarczonego dokumentu case study.",
+  metricsNote: "Rezultat indywidualny.",
 } as const;
 
 export interface CaseStudy {
@@ -107,7 +106,7 @@ export const boleslaw: CaseStudy = {
     widths: [400, 600, 800, 1200],
     intrinsic: { w: 1320, h: 2346 },
     alt: "Bolesław przed rozpoczęciem współpracy i po niej — zestawienie sylwetki",
-    caption: "Zestawienie sylwetki Bolesława przed i po współpracy · materiał źródłowy",
+    caption: "Zestawienie sylwetki Bolesława przed i po współpracy",
   },
 };
 
@@ -138,7 +137,7 @@ export const oskar: CaseStudy = {
     widths: [400, 600, 800],
     intrinsic: { w: 864, h: 1536 },
     alt: "Oskar przed rozpoczęciem współpracy i po niej — zestawienie sylwetki",
-    caption: "Zestawienie sylwetki Oskara przed i po współpracy · materiał źródłowy",
+    caption: "Zestawienie sylwetki Oskara przed i po współpracy",
   },
 };
 

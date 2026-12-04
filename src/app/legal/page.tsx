@@ -52,9 +52,8 @@ export default function LegalInfoPage() {
 
       <H2>Gwarancja Control Reset 90</H2>
       <P>
-        Pełne warunki gwarancji są przekazywane przed podjęciem decyzji o współpracy i nie są
-        jeszcze opublikowane na stronie. Do czasu ich publikacji wiążące jest wyłącznie
-        brzmienie przekazane bezpośrednio przez {site.company.legalName}.
+        Pełne warunki gwarancji są przekazywane przed podjęciem decyzji o współpracy. Wiążące
+        jest wyłącznie brzmienie przekazane bezpośrednio przez {site.company.legalName}.
       </P>
 
       <H2>Pozostałe dokumenty</H2>
